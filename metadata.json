@@ -1,0 +1,5 @@
+{
+  "name": "FBX Humanoid Poser",
+  "description": "An application to import a rigged humanoid FBX model, pose its joints using interactive controls, and export a PNG snapshot for creative workflows like Stable Diffusion.",
+  "requestFramePermissions": []
+}
